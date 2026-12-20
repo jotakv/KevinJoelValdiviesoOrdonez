@@ -1,11 +1,11 @@
-updatedAt: "2026-11-05"
+updatedAt: "2026-12-20"
 identity: 
   name: "Kevin Joel Valdivieso Ordóñez"
   headline: 
-    en: "Senior Dynamics 365 CE & Power Platform Consultant"
+    en: "Founder, ALLSETIC | Senior Dynamics 365 CE & Power Platform Consultant"
   photo: "images/profile.jpg"
   summary: 
-    en: "Senior Microsoft Dynamics 365 CE and Power Platform consultant with 7+ years of experience in CRM delivery, solution design, platform extensibility and Azure integrations. Combines hands-on C#/.NET and Dataverse expertise with requirements analysis, stakeholder workshops, Agile delivery and technical mentoring. Available for independent B2B consulting engagements."
+    en: "Senior Microsoft Dynamics 365 CE and Power Platform consultant with 7+ years of experience, now delivering independently through ALLSETIC from Madrid, Spain, remotely across Europe. I help organisations turn complex business requirements into connected, scalable CRM solutions: discovery and fit-gap workshops, Dataverse solution design, model-driven and Canvas apps, Power Automate, C#/.NET plug-ins, JavaScript/TypeScript, PCF controls and Azure integrations, with Azure DevOps ALM/CI-CD, code reviews and mentoring. Founder-led, hands-on delivery for Microsoft partners, consultancies and end clients on short or long B2B contracts."
 contacts: 
   phones: 
     primary: "+34 695 416 518"
@@ -17,7 +17,7 @@ contacts:
 experience: 
   -
     id: "freelance"
-    employer: "Freelance / Independent Consultant"
+    employer: "ALLSETIC — Freelance / Self-Employed"
     role: 
       en: "Independent Dynamics 365 CE & Power Platform Consultant"
     from: "2026-09"
@@ -26,79 +26,79 @@ experience:
       -
         id: "freelance-1"
         text: 
-          en: "Independent consulting practice focused on Dynamics 365 CE and Power Platform solution design and implementation for B2B engagements."
+          en: "Founder-led independent B2B consulting through ALLSETIC: Dynamics 365 CE and Power Platform solution design and implementation for Microsoft partners, consultancies and end clients, remote-first across Europe."
       -
         id: "freelance-2"
         text: 
-          en: "Functional service scope includes stakeholder discovery, requirements gathering, fit-gap analysis, user stories and solution demonstrations."
+          en: "Stakeholder discovery, requirements gathering, fit-gap analysis, user stories, acceptance criteria and solution demonstrations."
       -
         id: "freelance-3"
         text: 
-          en: "Technical service scope covers Dataverse, model-driven applications, Power Automate, C#/.NET, JavaScript/TypeScript and Azure integrations."
+          en: "Hands-on delivery: Dataverse data modelling and security, model-driven and Canvas apps, Power Automate, C#/.NET plug-ins, JavaScript/TypeScript, PCF controls and Azure integrations (Functions, Logic Apps, REST/OData)."
       -
         id: "freelance-4"
         text: 
-          en: "ALM and delivery scope includes Azure DevOps, Git, CI/CD, troubleshooting, code review and technical guidance."
+          en: "ALM and quality: Azure DevOps, Git, CI/CD, managed/unmanaged solutions, code reviews, mentoring and production troubleshooting."
       -
         id: "freelance-5"
         text: 
-          en: "Bridges business objectives with implementation planning and functional-technical documentation."
+          en: "Bridges business objectives with implementation planning and functional-technical documentation, owning agreed technical workstreams end to end."
   -
     id: "bravent"
     employer: "Bravent"
     role: 
-      en: "Senior Dynamics 365 CE & Power Platform Consultant"
+      en: "Senior Dynamics 365 CE & Power Platform Consultant (project Technical Lead)"
     from: "2023-09"
     to: "2026-09"
     bullets: 
       -
         id: "bravent-1"
         text: 
-          en: "Worked with Product Owners, Business Analysts, SMEs and end users to capture Dynamics 365 CE and Power Platform requirements."
+          en: "Hands-on Technical Lead for a quick-service restaurant group's Dynamics 365 HR employee-management solution (role-based model-driven apps for hiring, transfers, contract changes, terminations and absences): designed and contributed to a production new-hire integration to a third-party employment platform (JavaScript validation/JSON mapping, Dataverse Custom Action, C# Custom Workflow Activity with server-side REST authentication), with payload/outcome traceability in Dataverse."
       -
         id: "bravent-2"
         text: 
-          en: "Led discovery workshops and fit-gap analysis, translating business needs into functional requirements, user stories and delivery tasks."
+          en: "Travel/tourism group, Dynamics 365 Customer Service and Sales: developed C# plug-ins for B2B case-escalation notifications and tracking driven by actual email-creation results; redesigned a user-provisioning extension point to a System User creation plug-in; parameterised a Power Automate premium-email flow; investigated a voice-of-customer/NPS plug-in exception."
       -
         id: "bravent-3"
         text: 
-          en: "Designed solutions across Dynamics 365 Sales, Customer Service and Marketing using Dataverse, model-driven apps, Canvas Apps and Power Automate."
+          en: "Technical Lead, elevator industry CRM: weekly client requirements/priorities, architecture and roadmap, Azure DevOps user stories, estimation and allocation across junior/senior developers; specified bulk campaign generation of opportunities/quotes from contract-unit combinations with priced operations, launch/recovery rules and quote-recalculation behaviour."
       -
         id: "bravent-4"
         text: 
-          en: "Bridged business stakeholders and development teams to assess technical feasibility and define solution designs."
+          en: "Electrical wholesale distribution: functional design of a survey distribution and reminder solution (Outlook, form capture, Power Automate orchestration, Dataverse, Power Apps correction of uncertain associations), account-level reminder logic, UAT support and technical handover."
       -
         id: "bravent-5"
         text: 
-          en: "Prepared solution demonstrations, technical walkthroughs, release documentation and production handover materials."
+          en: "Hospitality/hotel group: developed the Power Apps Canvas application within a Power Platform solution using Power Automate automation, through to completion and production delivery."
       -
         id: "bravent-6"
         text: 
-          en: "Coordinated development tasks and mentored junior consultants through technical guidance, peer reviews and pair programming."
+          en: "Retail/fragrance Dynamics 365 project (2024): campaign-form behaviour preserving selected customers when the campaign changes (JavaScript, FetchXML, Web API), and specification/review of configurable validation rules for contact and tax data."
       -
         id: "bravent-7"
         text: 
-          en: "Designed integrations with SharePoint Online, SQL Server and external systems using Dataverse Web API, REST APIs, Azure Functions and Logic Apps."
+          en: "Led discovery workshops and fit-gap analysis with Product Owners, Business Analysts, SMEs and end users, translating needs into functional requirements, user stories, acceptance criteria and delivery tasks."
       -
         id: "bravent-8"
         text: 
-          en: "Developed and supported Dynamics 365 CE extensions using C#/.NET, JavaScript, TypeScript and Power Automate."
+          en: "Designed integrations with SharePoint Online, SQL Server and external systems using Dataverse Web API, REST APIs, Azure Functions and Logic Apps."
       -
         id: "bravent-9"
         text: 
-          en: "Supported Dataverse security, solution management, ALM and CI/CD with Azure DevOps, Git and managed/unmanaged solutions."
+          en: "Coordinated and mentored junior and senior developers through delegation, technical guidance, code reviews and pair programming."
       -
         id: "bravent-10"
         text: 
-          en: "Provided production support, troubleshooting and post-go-live stabilisation for Dynamics 365 CE and connected systems."
+          en: "Supported Dataverse security, solution management, ALM and CI/CD with Azure DevOps, Git and managed/unmanaged solutions."
       -
         id: "bravent-11"
         text: 
-          en: "Supported solution design and estimation, selecting standard platform functionality or custom development according to requirements."
+          en: "Production support, troubleshooting and post-go-live stabilisation for Dynamics 365 CE, Power Platform and connected systems."
       -
         id: "bravent-12"
         text: 
-          en: "Contributed to security documentation, environment governance and repeatable delivery practices."
+          en: "Solution design and estimation, selecting standard platform functionality versus custom development or integration according to requirements."
   -
     id: "alten"
     employer: "ALTEN"
@@ -476,7 +476,7 @@ certifications:
   -
     id: "cert-1"
     text: 
-      en: "MCSE: Cloud Platform and Infrastructure (qualification named in the existing portfolio)."
+      en: "MCSD / MCSE Microsoft Azure training — PUE (2018-2019)."
   -
     id: "cert-2"
     text: 
@@ -488,13 +488,17 @@ certifications:
   -
     id: "scrum-manager"
     text: 
-      en: "Scrum Master — Scrum Manager (training/certification listed in source CV, 2020)."
+      en: "Scrum Master — Scrum Manager (2020)."
 languages: 
   -
     id: "english"
     text: 
-      en: "English — Full Professional (portfolio statement; external C1/IELTS credential not verified)."
+      en: "English — Professional, Cambridge C1 Advanced / IELTS"
   -
     id: "spanish"
     text: 
       en: "Spanish — Native"
+  -
+    id: "german"
+    text: 
+      en: "German — Basic"
